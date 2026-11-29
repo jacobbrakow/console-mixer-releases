@@ -6,6 +6,11 @@ Requires LUNA 3.1.2 or later. The corresponding plugins and summing extensions m
 
 The mixer supports bus spill, track reordering, and saved layouts. See [Releases](https://github.com/jacobbrakow/console-mixer-releases/releases) for changes in each version.
 
+## New in 1.1.0
+
+- **Console view** stacks the SSL E Channel Strip’s IN, DYN, and EQ sections vertically so you can see the whole strip at once. Layers and Rows are still available.
+- **Fader Layer** lets you switch between **DAW Fader** for the LUNA channel level and **SSL Fader** for plug-in output trim and metering. Each control keeps its own setting when you switch layers.
+
 ## Install
 
 1. Download the `.lunaaddon` from [the latest release](https://github.com/jacobbrakow/console-mixer-releases/releases/latest).
