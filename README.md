@@ -1,4 +1,4 @@
-Console Mixer for LUNA
+# Console Mixer for LUNA
 
 Console Mixer is a dedicated mixer window for LUNA with UAD SSL E Channel Strip and SSL G Bus Compressor controls, Layers, Rows, and Console views, plus API and Neve summing controls.
 
