@@ -1,15 +1,18 @@
-# Console Mixer for LUNA
+Console Mixer for LUNA
 
-Console Mixer is a dedicated mixer window for LUNA with UAD SSL E Channel Strip and SSL G Bus Compressor controls, Layers and Rows layouts, and API and Neve summing views.
+Console Mixer is a dedicated mixer window for LUNA with UAD SSL E Channel Strip and SSL G Bus Compressor controls, Layers, Rows, and Console views, plus API and Neve summing controls.
 
 Requires LUNA 3.1.2 or later. The corresponding plugins and summing extensions must be available in LUNA to use their controls.
 
 The mixer supports bus spill, track reordering, and saved layouts. See [Releases](https://github.com/jacobbrakow/console-mixer-releases/releases) for changes in each version.
 
-## New in 1.1.0
+## Fader layers
 
-- **Console view** stacks the SSL E Channel Strip’s IN, DYN, and EQ sections vertically so you can see the whole strip at once. Layers and Rows are still available.
-- **Fader Layer** lets you switch between **DAW Fader** for the LUNA channel level and **SSL Fader** for plug-in output trim and metering. Each control keeps its own setting when you switch layers.
+Choose **DAW Fader** for the LUNA channel level. **SSL Fader** uses SSL styling across the mixer. Where an SSL E Channel Strip is loaded, its fader and meter follow the plug-in. Other tracks and buses keep their LUNA level and meters.
+
+## New in 1.1.2
+
+Swipe across matching mixer switches, switch views without losing your scroll position, and use the new 80% and 85% zoom settings or optional dark SSL bus faders. See the [1.1.2 release notes](https://github.com/jacobbrakow/console-mixer-releases/releases/tag/v1.1.2) for details.
 
 ## Install
 
